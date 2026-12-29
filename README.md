@@ -167,3 +167,5 @@ National Institute of Technology, Warangal (NIT Warangal)
 I-Cheng Yeh, "Modeling of strength of high-performance concrete using artificial neural networks", Cement and Concrete Research, 1998.
 
 Dataset: [UCI Machine Learning Repository – Concrete Compressive Strength](https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength)
+
+This project demonstrates the application of machine learning techniques to solve a practical problem in civil engineering.
