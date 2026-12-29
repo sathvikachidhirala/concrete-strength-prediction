@@ -117,7 +117,7 @@ Open a terminal in the project folder and run:
 ```bash
 python -m venv venv
 venv\Scripts\activate
-pip install -r Requirements.txt
+pip install -r requirements.txt
 streamlit run app.py
 ```
 
@@ -150,7 +150,7 @@ The model should predict approximately **26.5 MPa**.
 - `app.py` – Streamlit application.
 - `concrete_model.pkl` – Saved trained machine learning model.
 - `feature_columns.pkl` – Saved input feature columns.
-- `Requirements.txt` – List of required Python libraries.
+- `requirements.txt` – List of required Python libraries.
 
 ## About Me
 
