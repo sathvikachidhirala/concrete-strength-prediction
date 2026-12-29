@@ -2,7 +2,7 @@
 
 I'm a Civil Engineering student learning machine learning. This model predicts the compressive strength of a concrete mix (in MPa) based on its ingredients and curing age.
 
-**Try the app:** [Add your Streamlit link here after deploying]
+**Try the app:** https://concrete-strength-prediction-j7zptfmt4shhrphycpfizw.streamlit.app/
 
 ## The Short Version
 
